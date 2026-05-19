@@ -1,0 +1,5 @@
+object:obj0,obj1,obj2,obj3
+color:color0,color1,color2
+shape:shape0,shape1,shape2
+size:size0,size1,size2
+scene:scene

@@ -1,0 +1,2 @@
+cp(digit_classifier,I1,Y1):-op(Bag,S),tp([Y1,Y2],S),in(I1,Bag),in(I2,Bag).
+cp(digit_classifier,I2,Y2):-op(Bag,S),tp([Y1,Y2],S),in(I1,Bag),in(I2,Bag).

@@ -1,0 +1,4 @@
+object:obj0,obj1
+shape:cube,cylinder
+size:large,small
+image:img

@@ -1,0 +1,1 @@
+kp(X):-in(D0,X),in(D1,X),digit_class(D0,V0),digit_class(D1,V1),multiply(V0,V1,V2),op(X,V2).

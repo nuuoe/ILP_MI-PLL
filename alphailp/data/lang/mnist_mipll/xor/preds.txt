@@ -1,0 +1,6 @@
+tp:2:label_list,label
+op:2:bag,label
+tp_add:2:label_list,label
+tp_multiply:2:label_list,label
+tp_xor:2:label_list,label
+tp_max:2:label_list,label

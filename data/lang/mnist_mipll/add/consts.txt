@@ -1,0 +1,4 @@
+digit:d0,d1
+digit_value:0,1,2,3,4,5,6,7,8,9
+image:img
+spec:__T__,__F__

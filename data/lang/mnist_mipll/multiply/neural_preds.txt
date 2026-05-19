@@ -1,0 +1,3 @@
+in:2:digit,image
+digit_class:2:digit,digit_value
+op:2:image,digit_value

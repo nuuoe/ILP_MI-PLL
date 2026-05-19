@@ -1,0 +1,3 @@
+kp(scene):-in(obj0,scene),in(obj1,scene),in(obj2,scene),in(obj3,scene).
+kp(scene):-in(obj0,scene),in(obj1,scene),color(obj0,C),color(obj1,C).
+kp(scene):-in(obj0,scene),in(obj1,scene),closeby(obj0,obj1).

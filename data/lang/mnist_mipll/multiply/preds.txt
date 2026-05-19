@@ -1,0 +1,6 @@
+kp:1:image
+.:1:spec
+add:3:digit_value,digit_value,digit_value
+multiply:3:digit_value,digit_value,digit_value
+xor:3:digit_value,digit_value,digit_value
+op:2:image,digit_value

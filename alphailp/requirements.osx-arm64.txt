@@ -1,0 +1,18 @@
+### NSFR (Apple Silicon / osx-arm64)
+# torch==1.8.1 is not available on osx-arm64; install torch/torchvision separately.
+lark-parser
+scikit-learn
+torchsummary
+setuptools>=58.5.3
+tensorboard
+numpy>=1.18.5
+torchvision
+tqdm>=4.41.0
+matplotlib>=3.2.2
+opencv-python>=4.1.2
+Pillow
+PyYAML>=5.3.1
+scipy>=1.4.1
+seaborn
+pandas
+rtpt

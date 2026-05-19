@@ -1,0 +1,31 @@
+clause : atom ":-" body
+       | atom "."
+
+body : atom "," body
+	 | atom "."
+	 | "."
+
+atom : predicate "(" args ")"
+
+args : term "," args
+	 | term
+
+term : functor "(" args ")"
+	 | list
+	 | const
+	 | variable
+
+list : "[" args "]"
+
+const : /[a-z0-9\_\*]+/
+
+variable : /[A-Z][A-Za-z0-9_]*/
+
+functor : /[a-z0-9\_]+/
+
+predicate : /[a-z0-9\_]+/
+
+var_name : /[A-Z]/
+small_chars : /[a-z0-9]+/
+chars : /[^\+\|\s\(\)']+/[/\n+/]
+allchars : /[^']+/[/\n+/]
